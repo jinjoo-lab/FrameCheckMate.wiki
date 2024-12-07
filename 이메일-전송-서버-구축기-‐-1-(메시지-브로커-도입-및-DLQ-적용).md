@@ -95,16 +95,16 @@ RabbitMQ의 Listener 재시도를 도입해 Consumer(Notification Server)가 실
 
 ## Dead Letter Queue 적용
 
-![image.png](%E1%84%8B%E1%85%A1%E1%86%AF%E1%84%85%E1%85%B5%E1%86%B7%20%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A9%E1%86%BC%20%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B5%20-%201%20(Dead%20Letter%20Queue)%20154b94e1b2dc8003975efb6c456b9992/image%204.png)
+![image](https://github.com/user-attachments/assets/cec1515a-7258-4627-8fbd-f4422bfee14e)
 
 ### Dead Letter Queue 생성 코드
 
-![image.png](%E1%84%8B%E1%85%A1%E1%86%AF%E1%84%85%E1%85%B5%E1%86%B7%20%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A9%E1%86%BC%20%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B5%20-%201%20(Dead%20Letter%20Queue)%20154b94e1b2dc8003975efb6c456b9992/image%205.png)
+![image](https://github.com/user-attachments/assets/c2f18ea6-735b-49ff-b802-7ad27bcae32d)
 
 ### Member Queue에 DLQ 적용
 
-![image.png](%E1%84%8B%E1%85%A1%E1%86%AF%E1%84%85%E1%85%B5%E1%86%B7%20%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A9%E1%86%BC%20%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B5%20-%201%20(Dead%20Letter%20Queue)%20154b94e1b2dc8003975efb6c456b9992/image%206.png)
+![image](https://github.com/user-attachments/assets/3eafdab8-c4e7-4079-8079-09e7f4178786)
 
 ### Message Queue & DLQ Logic
 
-![image.png](%E1%84%8B%E1%85%A1%E1%86%AF%E1%84%85%E1%85%B5%E1%86%B7%20%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A9%E1%86%BC%20%E1%84%89%E1%85%A5%E1%84%87%E1%85%A5%20%E1%84%80%E1%85%AE%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B5%20-%201%20(Dead%20Letter%20Queue)%20154b94e1b2dc8003975efb6c456b9992/image%207.png)
+![image](https://github.com/user-attachments/assets/96bccd8d-339c-40e0-880b-a819fdbc2251)
